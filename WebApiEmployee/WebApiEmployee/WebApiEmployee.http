@@ -1,0 +1,45 @@
+@WebApiEmployee_HostAddress = http://localhost:5091
+
+
+
+GET {{WebApiEmployee_HostAddress}}/api/employee
+
+###
+
+POST {{WebApiEmployee_HostAddress}}/api/employee
+Content-Type: application/json
+
+{
+  "FullName" :"Maria Smith",
+   "Email": "ms@gmail.com",
+   "BirthDate" :"1995-02-13",
+   "PositionId" : 2
+}
+
+###
+
+PUT {{WebApiEmployee_HostAddress}}/api/employee
+Content-Type: application/json
+
+{
+  "EmployeeId":2,
+ "FullName" :"Maria Smith",
+   "Email": "ms@gmail.com",
+   "BirthDate" :"1995-04-04",
+   "PositionId" : 3
+}
+
+###
+
+@Id=1
+DELETE {{WebApiEmployee_HostAddress}}/api/employee/{{Id}}
+
+###
+
+GET {{WebApiEmployee_HostAddress}}/api/employee/{{Id}}
+
+###
+
+GET {{WebApiEmployee_HostAddress}}/api/position
+
+###
